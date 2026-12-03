@@ -30,6 +30,7 @@ Link concepts with `[[wikilinks]]` (e.g. `[[neuron|neuron]]`) so the graph conne
 - [x] David E. Rumelhart, Geoffrey E. Hinton & Ronald J. Williams (1986), *Learning Representations by back-propagating errors* 
 - [x] Corinna Cortes & Vladimir Vapnik (1995), *Support-Vector Networks*
 - [x] Leo Breiman (2001), *Random Forests*
+- [x] Freund & Schapire (1996), *A Decision-Theoretic Generalization of On-Line Learning and and Application to Boosting*
 - [ ] Remaining papers from the Gemini list
 
 ## Commit convention
