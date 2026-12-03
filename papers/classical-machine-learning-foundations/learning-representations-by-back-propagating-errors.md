@@ -89,5 +89,8 @@ $$
 * Where: 
 	* $t$ is incremented by $1$ for each sweep through the whole set of input-output cases.
 	* $\alpha$ is an exponential decay factor between $0$ and $1$ that determines the relative contribution of the current gradient and earlier gradients to the weight change.
+* To break symmetry, they start with small random weights.
 * The most obvious drawback of the learning procedure is that the error-surface may contain [[local-minimum|local minimum]], so that [[gradient-descent|gradient descent]] is not guaranteed to find a [[global-minimum|global minimum]].
 * However, in the experience, the network very rarely gets stuck in poor local minima that are significantly worse than the global minimum.
+* Adding a few more connections create extra dimensions that provide paths around the barriers that create poor local minima in the lower dimensional subspaces.
+* The learning procedure is not a plausible model of learning in brains.
