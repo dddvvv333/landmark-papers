@@ -4,11 +4,19 @@
 * Published: 1959.
 * The Physilogical Society.
 # Content
-## Introduction
+## Methods
 * 24 cats were used.
-* The [[retina|retina's]] were stimulated with light.
+* [[eye|Eyes]] where inmobilized.
+* The [[retina|retina's]] were stimulated with a multibeam ophtalmoscope.
+* Stimulus durations were of the order of 1 sec.
+* For binocular studies:
+	* The cats faced a large screen covering most of the visual field.
+	* Light spots of various sizes and shapes were projected.
+	* Light source was a tungsten filament projector mounted on and adjustable tripod.
+	* Stimuli could be moved across the screen in various directions and with different speeds.
+* There is evidence that cortical cells and afferent fibres differ in their firing patterns and in their responses to diffuse light.
 ## Results
-* In most units it was possible to find a restricted area in the [[retina]] from which firing could be influenced by light, The receptive field.
+* In most units it was possible to find a restricted area in the [[retina]] from which firing could be influenced by light - The receptive field.
 * Some areas produced firings when illuminated, others when illumination stopped.
 * Most receptive fields could be subdivided into excitatory and inhibitory regions.
 	* Excitatory = Illumination produced an increase in frequency of firing.
