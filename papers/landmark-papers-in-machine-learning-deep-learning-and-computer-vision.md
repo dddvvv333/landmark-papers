@@ -5,4 +5,5 @@
  4. [[learning-representations-by-back-propagating-errors|Learning representations by back-propagating errors]]
  5. [[support-vector-networks|Support-Vector Networks]]
  6. [[random-forests|Random Forests]]
+ 7. [[a-decision-theoretic-generalization-of-on-line-learning-and-an-application-to-boosting | A Decision-Theoretic Generalization of On-Line Learning and an Application to Boosting]]
  
