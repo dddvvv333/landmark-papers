@@ -105,3 +105,13 @@ Do for t = 1, ..., T
 ### Improving the Error Bound
 + Using the weighted average of the weak hypothesis, one can improve the bound of the error by a factor of 2.
 ## Boosting for multi-class and regression problems
+### First Multi-class Extension
++ The error is replaced respect to the original AdaBoost.
++ The final hypothesis outputs the label that maximizes the sum of the weights of the weak hypotheses predicting that label.
+### Second Multi-class Extension
+* Label space Y is finite.
+* The weak learner generates hypotheses which *measures the degree to which it is believed that y is the correct label associated with instace x*.
+### Boosting Regression Algorithms
++ The weaklearner goal is to find a hypothesis which given some x value, predicts approximately the value y that is likely to be seen.
++ More precisely, it attemps to find an h with small mean squared error.
++ The regression problem is reduced to a binary classification problem and then AdaBoost is aplied.
